@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<h1 class="title">🔥 Daily Habit Tracker</h1>
+
+<div class="quoteCard" id="quoteBox"></div>
+
+<div class="topButtons">
+    <button onclick="goToProgress()">📊 Dashboard</button>
+    <button onclick="addHabit()">+ Add Habit</button>
+</div>
+
+<div class="card">
+    <div id="progressText"></div>
+
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+</div>
+
+<div class="card">
+    <div id="table"></div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+const quotes = [
+    "Discipline beats motivation.",
+    "Small daily wins create big results.",
+    "No zero days.",
+    "Consistency is your superpower.",
+    "Focus. Execute. Repeat.",
+    "Your future body is built today."
+];
+
+quoteBox.innerText =
+    quotes[Math.floor(Math.random()*quotes.length)];
+</script>
+
+</body>
+</html>

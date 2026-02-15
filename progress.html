@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Progress Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="dark">
+
+<h1 class="title">📈 Progress Dashboard</h1>
+
+<button onclick="goBack()">⬅ Back</button>
+
+<div class="quoteCard" id="quoteBox"></div>
+
+<select id="habitSelect" onchange="singleHabitChart()"></select>
+
+<div class="dashboard">
+
+    <!-- LEFT -->
+    <div class="leftCharts">
+        <div class="card"><canvas id="lineChart"></canvas></div>
+        <div class="card"><canvas id="barChart"></canvas></div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="rightCharts">
+        <div class="card"><canvas id="donutChart"></canvas></div>
+        <div class="card"><canvas id="radarChart"></canvas></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+const quotes = [
+    "Consistency creates champions.",
+    "Track it. Improve it.",
+    "Habits decide your future.",
+    "Strong mind → strong body.",
+    "Every day counts",
+    "you can do it. "
+];
+
+quoteBox.innerText =
+    quotes[Math.floor(Math.random()*quotes.length)];
+</script>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family: Arial;
+    padding:30px;
+    text-align:center;
+}
+
+/* DARK THEME */
+.dark{
+    background: linear-gradient(135deg,#1f1c2c,#2c3e50);
+    color:white;
+}
+
+/* TITLES */
+.title{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+/* GLASS CARD */
+.card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(14px);
+    padding:20px;
+    border-radius:18px;
+    margin:15px auto;
+    width:100%;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* QUOTE */
+.quoteCard{
+    width:70%;
+    max-width:850px;
+    margin:20px auto;
+    padding:16px;
+    font-weight:bold;
+    border-radius:14px;
+    background: rgba(255,255,255,0.12);
+}
+
+/* BUTTON */
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:10px;
+    background:#4cafef;
+    color:white;
+    cursor:pointer;
+    margin:8px;
+    transition:0.25s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    opacity:0.9;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.06);
+    color:white;
+}
+
+td, th{
+    border:1px solid rgba(255,255,255,0.18);
+    padding:8px;
+}
+
+/* HABIT BOX */
+.box{
+    display:inline-block;
+    width:20px;
+    height:20px;
+    border:2px solid white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.checked{
+    background:#4cafef;
+}
+
+/* PROGRESS BAR */
+.progress-bar{
+    height:12px;
+    background:#333;
+    border-radius:12px;
+    margin-top:10px;
+    width:100%;
+}
+
+#progressFill{
+    height:100%;
+    background:#4cafef;
+    border-radius:12px;
+}
+
+/* DASHBOARD LAYOUT */
+.dashboard{
+    display:flex;
+    gap:40px;
+    margin:60px auto;
+    width:95%;
+    max-width:1350px;
+}
+
+.leftCharts,
+.rightCharts{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+/* BIGGER PREMIUM CHART SIZE */
+canvas{
+    width:100% !important;
+    height:340px !important;
+}
+
+select{
+    padding:8px;
+    margin:20px auto;
+    border-radius:8px;
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+    .dashboard{
+        flex-direction:column;
+    }
+
+    .quoteCard{
+        width:90%;
+    }
+}
